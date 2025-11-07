@@ -16,7 +16,7 @@ Confexia is an intuitive, modern web platform designed to simplify the planning,
 
 ## 🏗️ Project Architecture
 
-Confexia/
+```Confexia/
 │
 ├── conf-mngmt-backend/ # Backend (Node.js + Express + MongoDB)
 │ ├── server.js
@@ -38,10 +38,7 @@ Confexia/
 │ ├── App.jsx
 │ └── main.jsx
 ├── tailwind.config.js
-└── vite.config.js
-
-markdown
-Copy code
+└── vite.config.js```
 
 ---
 
